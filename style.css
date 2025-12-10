@@ -1,0 +1,191 @@
+.frame-editor-panel {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 350px;
+    background: #1a1a2e;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+    z-index: 9999;
+    color: #fff;
+    font-family: Arial, sans-serif;
+    display: none;
+}
+
+.frame-editor-panel.visible {
+    display: block;
+}
+
+.frame-editor-toggle-btn {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    width: 28px;
+    height: 28px;
+    background: rgba(26, 26, 46, 0.6);
+    border: 1px solid rgba(233, 69, 96, 0.3);
+    border-radius: 5px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 14px;
+    cursor: pointer;
+    z-index: 9998;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.frame-editor-toggle-btn:hover {
+    background: rgba(26, 26, 46, 0.9);
+    border-color: #e94560;
+    color: #fff;
+}
+
+.frame-editor-header {
+    background: #16213e;
+    padding: 15px;
+    border-radius: 10px 10px 0 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.frame-editor-header h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.frame-editor-btn-close {
+    background: #e94560;
+    border: none;
+    color: white;
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 20px;
+    line-height: 1;
+}
+
+.frame-editor-btn-close:hover {
+    background: #ff6b81;
+}
+
+.frame-editor-content {
+    padding: 15px;
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.frame-editor-section {
+    margin-bottom: 20px;
+}
+
+.frame-editor-section h4 {
+    margin: 0 0 10px 0;
+    font-size: 14px;
+    color: #0f3460;
+    background: #e94560;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.frame-editor-section label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 5px;
+    color: #aaa;
+}
+
+.frame-editor-section input[type="text"],
+.frame-editor-section input[type="number"] {
+    width: 100%;
+    padding: 8px;
+    background: #0f3460;
+    border: 1px solid #16213e;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.frame-editor-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.frame-editor-btn {
+    width: 100%;
+    padding: 10px;
+    background: #0f3460;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: background 0.3s;
+}
+
+.frame-editor-btn:hover {
+    background: #16213e;
+}
+
+.frame-editor-btn-primary {
+    background: #e94560;
+}
+
+.frame-editor-btn-primary:hover {
+    background: #ff6b81;
+}
+
+.frame-editor-btn-danger {
+    background: #666;
+}
+
+.frame-editor-btn-danger:hover {
+    background: #888;
+}
+
+.frame-editor-mode-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.frame-editor-mode-btn {
+    margin-top: 0;
+}
+
+.frame-editor-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.8);
+    z-index: 10000;
+}
+
+.frame-editor-preview {
+    user-select: none;
+}
+
+.frame-editor-content::-webkit-scrollbar {
+    width: 8px;
+}
+
+.frame-editor-content::-webkit-scrollbar-track {
+    background: #0f3460;
+    border-radius: 10px;
+}
+
+.frame-editor-content::-webkit-scrollbar-thumb {
+    background: #e94560;
+    border-radius: 10px;
+}
+
+.frame-editor-content::-webkit-scrollbar-thumb:hover {
+    background: #ff6b81;
+}

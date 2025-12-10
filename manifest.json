@@ -1,0 +1,11 @@
+{
+  "display_name": "Frame Editor",
+  "loading_order": 1,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Your Name",
+  "version": "1.0.0",
+  "homePage": "https://github.com/yourusername/frame-editor"
+}
